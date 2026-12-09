@@ -12,13 +12,13 @@
 # Walter Cheuk <wwycheuk@gmail.com>, 2007
 # Cheng-Chia Tseng <pswo10680@gmail.com>, 2017. #zanata
 # Allan Nordhøy <epost@anotheragency.no>, 2020.
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-05-09 17:46+0200\n"
-"PO-Revision-Date: 2025-04-06 20:05+0000\n"
+"PO-Revision-Date: 2026-12-09 06:18+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/fedora-sysv/chkconfig/zh_TW/>\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: ../chkconfig.c:41
 #, c-format
@@ -606,10 +606,9 @@ msgid "altdir %s invalid\n"
 msgstr "altdir %s 無效\n"
 
 #: ../alternatives.c:1520
-#, fuzzy, c-format
-#| msgid "failed to create %s: %s\n"
+#, c-format
 msgid "failed to create admindir: %s\n"
-msgstr "建立 %s 失敗：%s\n"
+msgstr "無法建立 admindir：%s\n"
 
 #: ../alternatives.c:1525
 #, c-format
